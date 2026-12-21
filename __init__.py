@@ -58,7 +58,7 @@ _enabled = False
 def _process_image_data(self: CoverArtBox, image: CoverArtImage, data: bytes, image_info: ImageInfo) -> None:
     """Perform cover art processing on provided image data."""
 
-    def callback(result=None, error=None) -> None:  # ruff: ignore[missing-type-function-argument]
+    def callback(result=None, error=None) -> None:  # ruff: ignore[unannotated-parameter]
         pass
 
     album = None
